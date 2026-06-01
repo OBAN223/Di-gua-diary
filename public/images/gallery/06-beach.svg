@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='960' height='540' viewBox='0 0 960 540'>
+  <defs>
+    <linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'>
+      <stop offset='0%' style='stop-color:#FFDAB9'/>
+      <stop offset='100%' style='stop-color:#FFE4C9'/>
+    </linearGradient>
+  </defs>
+  <rect width='960' height='540' fill='url(#g)' rx='16'/>
+  <text x='50%' y='45%' text-anchor='middle' fill='white' font-size='43.2px' font-family='system-ui, sans-serif' font-weight='bold'>🌊 第一次看海</text>
+  <text x='50%' y='58%' text-anchor='middle' fill='rgba(255,255,255,0.7)' font-size='27px' font-family='system-ui, sans-serif'>☁️ 地瓜</text>
+</svg>
