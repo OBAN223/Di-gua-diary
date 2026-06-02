@@ -139,7 +139,7 @@ export function MediaCard({ item, onClick, onDelete, priority = false }: MediaCa
                 <button
                   onClick={(e) => {
                     e.stopPropagation();
-                    onDelete(item);
+                    onDelete?.(item);
                     setShowConfirm(false);
                   }}
                   className="px-4 py-2 bg-red-500 hover:bg-red-600 text-white text-sm font-semibold rounded-xl transition-colors"
